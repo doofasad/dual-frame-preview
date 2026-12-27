@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Desktop + mobile build — Darbhanga Jindal Stainless Steel &amp; Aluminium Works</title>
+<meta name="description" content="The shop site shown twice, at desktop and phone width, moving together as the page scrolls.">
+<link rel="stylesheet" href="assets/app.css">
+<script>try{localStorage.setItem("jindal-gate-seen-v4","1")}catch(e){}</script>
+</head>
+<body data-device="both">
+
+<div class="top">
+<header class="bar">
+  <nav class="pills" aria-label="What the shop makes">
+    <span class="pill">Gates</span>
+    <span class="pill">Grills</span>
+    <span class="pill">Railings</span>
+    <span class="pill">Sheds</span>
+  </nav>
+  <span class="pill pill--solid">Darbhanga Jindal Steel</span>
+</header>
+
+<div class="build" id="build">
+  <button class="build__btn" id="build-btn" aria-expanded="false" aria-controls="build-menu">
+    <span class="build__dot" aria-hidden="true"></span>
+    <span class="build__label" id="build-label">Desktop + mobile</span>
+    <span class="build__sub">build</span>
+    <svg class="build__caret" width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+  </button>
+  <div class="build__menu" id="build-menu" role="menu" aria-labelledby="build-btn" hidden>
+    <button role="menuitemradio" aria-checked="true" data-device="both">
+      <span>Desktop + mobile</span><small>both, together</small>
+    </button>
+    <button role="menuitemradio" aria-checked="false" data-device="desktop">
+      <span>Desktop</span><small>1440 px</small>
+    </button>
+    <button role="menuitemradio" aria-checked="false" data-device="mobile">
+      <span>Mobile</span><small>390 px</small>
+    </button>
+  </div>
+</div>
+</div>
+
+<p class="lede">The same page, twice. Desktop above, phone below. Both move as you scroll, so you can watch one design answer both widths.</p>
+
+<main>
+
+  <section class="scene" data-scene data-device-scene="desktop">
+    <div class="pin">
+      <div class="meta">
+        <span class="meta__label">Desktop &middot; 1440 px</span>
+        <span class="meta__hint">scroll to walk the page</span>
+      </div>
+      <figure class="frame frame--desktop">
+        <div class="glass">
+          <iframe class="page" src="sites/shop/index.html" title="The shop site at desktop width" scrolling="no"></iframe>
+        </div>
+      </figure>
+      <p class="under">One page: work photos, what the shop makes, address, hours, phone, WhatsApp. <a href="sites/shop/index.html" target="_blank" rel="noopener">Open it on its own &nearr;</a></p>
+    </div>
+  </section>
+
+  <section class="scene scene--phone" data-scene data-device-scene="mobile">
+    <div class="pin">
+      <p class="cap cap--left">
+        <span>Same page</span>
+        <b>Fitted to a phone</b>
+        <i>+ one tap to call</i>
+      </p>
+      <figure class="frame frame--phone">
+        <div class="glass">
+          <iframe class="page" src="sites/shop/index.html" title="The shop site at phone width" scrolling="no"></iframe>
+        </div>
+      </figure>
+      <p class="cap cap--right">
+        <span>No app, no login</span>
+        <b>English / हिंदी</b>
+        <i>+ directions in one tap</i>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>&copy; 2026 Darbhanga Jindal Stainless Steel &amp; Aluminium Works &middot; Shivdhara, Darbhanga</span>
+  <a class="pill" href="https://monastainlessdarbhanga.vercel.app" target="_blank" rel="noopener">Live site &nearr;</a>
+</footer>
+<p class="note">Preview build. The page inside the frames is a copy of the live site, kept out of search results; the live site is the link in the footer.</p>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
