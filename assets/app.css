@@ -33,6 +33,7 @@ body {
 
 .top {
   position: sticky;
+  display: flow-root;
   top: 0;
   z-index: 10;
   padding-bottom: 12px;
@@ -225,7 +226,7 @@ body {
 }
 
 .frame--phone .glass {
-  width: min(320px, calc((100vh - var(--top) - 132px) * 0.462));
+  width: min(320px, calc((100vh - var(--top) - 156px) * 0.462));
   aspect-ratio: 390 / 844;
   border-radius: 38px;
 }
